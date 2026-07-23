@@ -1,0 +1,13 @@
+import random
+
+while True:
+ Play = input("roll the dice? (yes/no): ").lower()
+ if Play == "yes":
+    Dice1 = random.randint(1, 6)
+    Dice2 = random.randint(1,6)
+    print(f"({Dice1}, {Dice2}")
+ elif Play == "no" :
+    print("Thanks For Playing!")
+    break
+ else:
+    print("Invalid Error")
